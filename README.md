@@ -3,7 +3,7 @@
 **A Whitepaper on Defensive Nullification of Agentic Offensive Frameworks**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://zenodo.org/badge/DOI/YOUR_ZENODO_DOI.svg)](https://doi.org/YOUR_ZENODO_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25592579.svg)](https://doi.org/10.5281/zenodo.25592579)
 ![Version](https://img.shields.io/badge/Version-1.1-blue)
 
 ---
@@ -51,7 +51,7 @@ The whitepaper text and documentation in this repository are licensed under the 
 
 If you use or reference this work, please cite it as follows:
 
-> Chan, D. K. H. (2026). *DANG! Decentralized ARTEX Nullifier Guard: A Whitepaper on Defensive Nullification of Agentic Offensive Frameworks* (Version 1.1). Wildnerve AI. https://doi.org/[YOUR_ZENODO_DOI]
+> Chan, D. K. H. (2026). *DANG! Decentralized ARTEX Nullifier Guard: A Whitepaper on Defensive Nullification of Agentic Offensive Frameworks* (Version 1.1). Wildnerve AI. https://doi.org/10.5281/zenodo.25592579]
 
 *(A `CITATION.cff` file is included in this repository for automated citation manager support.)*
 
