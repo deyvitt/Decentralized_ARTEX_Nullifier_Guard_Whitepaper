@@ -36,6 +36,9 @@ The full technical specification, governance model, and implementation status ar
 
 👉 **[Download the DANG Whitepaper v1.1 (PDF)](./DANG.pdf)**
 
+## 💻 Clone the Repository
+We have built the first version of this Decentralized ARTEX Nullifier Guard software that is open-source. Developers are encouraged to have a look:
+
 *Note: DANG is currently at the specification stage. The BRAIN and JEPA substrates exist as scaffolded components. The ablation experiments required to validate its empirical claims are the next phase of research.*
 
 ## ⚖️ Governance & License
