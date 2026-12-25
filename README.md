@@ -39,6 +39,8 @@ The full technical specification, governance model, and implementation status ar
 ## 💻 Clone the Repository
 We have built the first version of this Decentralized ARTEX Nullifier Guard software that is open-source. Developers are encouraged to have a look:
 
+👉 **https://github.com/deyvitt/dang-jepa**
+
 *Note: DANG is currently at the specification stage. The BRAIN and JEPA substrates exist as scaffolded components. The ablation experiments required to validate its empirical claims are the next phase of research.*
 
 ## ⚖️ Governance & License
